@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PokeRadar Fake GPS</string>
+
+    <string name="search_hint">Buscar endereço ou local</string>
+    <string name="btn_start_mock">Iniciar</string>
+    <string name="btn_stop_mock">Parar</string>
+    <string name="btn_joystick_toggle">Joystick</string>
+    <string name="btn_open_dev_settings">Abrir Opções do desenvolvedor</string>
+
+    <string name="status_idle">Toque no mapa para escolher um local</string>
+    <string name="status_point_selected">Local selecionado: %1$.5f, %2$.5f</string>
+    <string name="status_mocking_active">Localização falsa ATIVA em %1$.5f, %2$.5f</string>
+    <string name="status_not_mock_app">Este app não está definido como app de localização fictícia. Ative em Opções do desenvolvedor.</string>
+
+    <string name="notif_channel_name">Localização falsa</string>
+    <string name="notif_channel_desc">Mostra quando a localização falsa está ativa</string>
+    <string name="notif_title">PokeRadar Fake GPS ativo</string>
+    <string name="notif_text">Localização fictícia em uso</string>
+    <string name="notif_action_stop">Parar</string>
+
+    <string name="permission_location_rationale">É necessário conceder a permissão de localização para usar o app.</string>
+    <string name="error_set_mock_provider">Não foi possível definir o provedor de localização fictícia. Verifique se este app está selecionado em Opções do desenvolvedor > Selecionar app de localização fictícia.</string>
+    <string name="error_search_failed">Não foi possível encontrar esse endereço.</string>
+</resources>
